@@ -57,6 +57,7 @@ AI Powered Smart Agriculture using Machine Learning
 
 st.divider()
 
+
 # Input Fields
 st.markdown('<div class="input-card">', unsafe_allow_html=True)
 
